@@ -71,6 +71,16 @@ telco-customer-churn-analysis/
     └── README.md                       BRD and project report
 ```
 
+## How the Project Works
+
+1. **Load raw data.** All 21 columns are imported as text first, so blank values cannot break the import. The raw table is never changed.
+2. **Check the data.** 7,043 rows, 7,043 unique customers, 11 blank `TotalCharges`.
+3. **Clean the data.** A clean table is built with the right data types and helper columns.
+4. **Analyse.** SQL queries answer the business questions page by page.
+5. **Score the risk.** Each customer gets points, then a level: Low, Medium or High.
+6. **Check the score.** The score is compared with who really left.
+7. **Build the dashboard.** Six Power BI pages are built from the final table.
+8. **Match the numbers.** Key numbers in SQL and Power BI are compared and match.
 
 
 

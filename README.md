@@ -82,6 +82,14 @@ telco-customer-churn-analysis/
 7. **Build the dashboard.** Six Power BI pages are built from the final table.
 8. **Match the numbers.** Key numbers in SQL and Power BI are compared and match.
 
+### Data cleaning log
+
+1. All columns were imported as text first, then converted.
+2. The 11 blank `TotalCharges` values (all tenure 0) were set to NULL, not guessed.
+3. Data types were fixed: whole numbers, decimals and text.
+4. No duplicate customers were found.
+5. Helper columns were added: `churn_flag`, `tenure_group`, `senior_label`, `charge_band`, `addon_count`.
+
 
 
 

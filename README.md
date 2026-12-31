@@ -111,6 +111,23 @@ Each customer gets points from three factors. The total is between 0 and 8.
 - 58.1% of High-risk customers really left. The High group catches 51.3% of all customers who left.
 - High starts at 7 because a cut-off of 6 would flag 3,117 customers (44% of everyone), which is too many to contact.
 
+## Dashboard
+
+| Page | Question it answers |
+| --- | --- |
+| 1. Overview | How many customers leave and how much revenue is lost? |
+| 2. Customer Profile | Which types of customers leave most? |
+| 3. Contract and Billing | Do contract, payment method and price affect churn? |
+| 4. Services and Tenure | Do services and length of stay affect churn? |
+| 5. Risk Segments | Who is at risk, and does the score work? |
+| 6. Actions | Who should we contact first, and what is the benefit? |
+
+![Page 1 - Overview](images/page1_overview.png)
+![Page 2 - Customer Profile](images/page2_customer_profile.png)
+![Page 3 - Contract and Billing](images/page3_contract_billing.png)
+![Page 4 - Services and Tenure](images/page4_services_tenure.png)
+![Page 5 - Risk Segments](images/page5_risk_segments.png)
+![Page 6 - Actions](images/page6_actions.png)
 
 
 

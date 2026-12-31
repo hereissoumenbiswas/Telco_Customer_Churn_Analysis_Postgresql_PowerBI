@@ -122,9 +122,9 @@ Each customer gets points from three factors. The total is between 0 and 8.
 | 5. Risk Segments | Who is at risk, and does the score work? |
 | 6. Actions | Who should we contact first, and what is the benefit? |
 
-![Page 1 - Overview](images/page1_overview.png)
-![Page 2 - Customer Profile](images/page2_customer_profile.png)
-![Page 3 - Contract and Billing](images/page3_contract_billing.png)
+![Page 1 - Overview](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/01_Executive_Summary.png)
+![Page 2 - Customer Profile]()
+![Page 3 - Contract and Billing](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/03_Contract%20and%20Billing.png)
 ![Page 4 - Services and Tenure](images/page4_services_tenure.png)
 ![Page 5 - Risk Segments](images/page5_risk_segments.png)
 ![Page 6 - Actions](images/page6_actions.png)

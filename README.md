@@ -50,25 +50,32 @@ The business has customer data but does not know:
 ## Project Structure
 
 ```
-telco-customer-churn-analysis/
-├── README.md
-├── data/
-│   └── README.md                       (where to put the CSV)
-├── sql/
-│   ├── 01_setup_raw.sql                create the raw table
-│   ├── 02_clean.sql                    clean table and helper columns
-│   ├── 03_data_checks.sql              data quality checks
-│   ├── 04_analysis.sql                 questions for dashboard Pages 1-4
-│   ├── 05_risk_score.sql               build the risk score
-│   ├── 06_validation_and_actions.sql   check the score, Pages 5-6
-│   └── 07_recommendation_support.sql   numbers behind the recommendations
-├── powerbi/
-│   ├── README.md                       how to open and connect the dashboard
-│   └── measures.md                     all DAX measures
-├── images/
-│   └── README.md                       screenshot names
-└── docs/
-    └── README.md                       BRD and project report
+Telco-Customer-Churn-Analysis/
+│
+├── BRD/
+│
+├── dashboard_screenshots/
+│   ├── page_01_executive_overview.png
+│   ├── page_02_customer_profile.png
+│   ├── page_03_contract_and_billing.png
+│   ├── page_04_services_and_tenure.png
+│   ├── page_05_risk_segments.png
+│   └── page_06_actions.png
+│
+├── dataset/
+│
+├── documentations/
+│   └── business_questions_with_sql_query_and_output
+│
+├── project_report/
+│
+├── sql_scripts/
+│   ├── 01_database_setup.sql
+│   ├── 02_analysis_01.sql
+│   ├── 03_risk_score.sql
+│   └── 04_analysis_02.sql
+│
+└── README.md
 ```
 
 ## How the Project Works

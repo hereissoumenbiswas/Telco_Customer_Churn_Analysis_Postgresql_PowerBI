@@ -170,7 +170,13 @@ Each customer gets points from three factors. The total is between 0 and 8.
 
 ## Author
 
-**Soumen Biswas**, Data Science and Analytics Intern, Zidio Development
+**Soumen Biswas**
+(Data Science graduate, Data Science and Analytics Intern at Zidio Development)
+
+Developed as part of a data science and analytics internship project with Zidio Development (Month Two).
+
+- GitHub: (https://github.com/hereissoumenbiswas)
+- LinkedIn: (https://www.linkedin.com/in/hereissoumenbiswas/)
 
 
 

@@ -28,3 +28,27 @@ The business has customer data but does not know:
 4. whether services and length of stay affect churn
 5. which current customers may leave soon
 6. what to do to reduce churn
+
+## Dataset
+
+- **Name:** Telco Customer Churn (IBM sample dataset, also on Kaggle). Source: [[IBM telco-customer-churn-on-icp4d](https://github.com/IBM/telco-customer-churn-on-icp4d)](https://www.kaggle.com/datasets/yeanzc/telco-customer-churn-ibm-dataset)
+- **Size:** 7,043 customers, 21 columns
+- **Target column:** `Churn` (Yes or No)
+- **Notes:**
+  - It describes a **fictional** telecom company, so the figures are not real company money.
+  - The currency is not stated in the dataset.
+  - `SeniorCitizen` is stored as 0 and 1.
+  - 11 customers have a blank `TotalCharges`. All 11 are new customers with tenure 0.
+  - There is no date column, so trends over time cannot be shown.
+
+
+
+
+
+
+
+
+
+
+
+

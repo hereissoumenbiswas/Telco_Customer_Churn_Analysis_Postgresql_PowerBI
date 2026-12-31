@@ -17,3 +17,14 @@ This project cleans and analyses a telecom customer dataset in PostgreSQL, build
 | Churn of High-risk customers (risk score) | 58.1%, about 2.2 times the average |
 | Active high-risk customers | 692 |
 | Monthly revenue at risk | 52,728.85 |
+
+## Business Problem
+
+The business has customer data but does not know:
+
+1. how many customers leave, and how much revenue it loses
+2. which types of customers leave most
+3. whether contract, payment method or price drives churn
+4. whether services and length of stay affect churn
+5. which current customers may leave soon
+6. what to do to reduce churn

@@ -126,7 +126,7 @@ Each customer gets points from three factors. The total is between 0 and 8.
 ![Page 2 - Customer Profile](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/02_Customer_Profile.png)
 ![Page 3 - Contract and Billing](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/03_Contract%20and%20Billing.png)
 ![Page 4 - Services and Tenure](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/04_Services%20and%20Tenure.png)
-![Page 5 - Risk Segments](images/page5_risk_segments.png)
+![Page 5 - Risk Segments](https://github.com/hereissoumenbiswas/Telco_Customer_Churn_Analysis_Postgresql_PowerBI/blob/main/dashboard_screenshots/05_Risk_Segments.png)
 ![Page 6 - Actions](images/page6_actions.png)
 
 ## Key Findings

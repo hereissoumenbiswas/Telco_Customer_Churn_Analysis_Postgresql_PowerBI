@@ -90,6 +90,26 @@ telco-customer-churn-analysis/
 4. No duplicate customers were found.
 5. Helper columns were added: `churn_flag`, `tenure_group`, `senior_label`, `charge_band`, `addon_count`.
 
+## Risk Score
+
+Each customer gets points from three factors. The total is between 0 and 8.
+
+| Factor | Rule | Points |
+| --- | --- | --- |
+| Contract | Month-to-month / One year / Two year | 3 / 1 / 0 |
+| Tenure group | 0-12 / 13-24 / 25-48 / 49+ months | 3 / 2 / 1 / 0 |
+| Monthly charges | 70 or more / 50 to 69.99 / under 50 | 2 / 1 / 0 |
+
+**High** = 7 or 8 points, **Medium** = 4 to 6, **Low** = 0 to 3.
+
+| Risk level | Customers | Churn rate |
+| --- | --- | --- |
+| High | 1,650 | 58.06% |
+| Medium | 2,654 | 28.52% |
+| Low | 2,739 | 5.62% |
+
+- 58.1% of High-risk customers really left. The High group catches 51.3% of all customers who left.
+- High starts at 7 because a cut-off of 6 would flag 3,117 customers (44% of everyone), which is too many to contact.
 
 
 

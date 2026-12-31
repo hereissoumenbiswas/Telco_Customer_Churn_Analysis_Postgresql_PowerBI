@@ -152,6 +152,26 @@ Each customer gets points from three factors. The total is between 0 and 8.
 
 **Next step:** contact the 692 high-risk customers first, keep a similar group uncontacted, and compare churn after 3 months. A 5 point fall in churn would save about 352 customers and about 26,215 a month.
 
+## Limitations
+
+- The risk score is a simple rule, not a machine-learning model.
+- The cut-offs were chosen and checked on the same data, so the accuracy is a good guide, not a guarantee.
+- The results show links, not causes.
+- The dataset is a sample from a fictional company, and the currency is not stated.
+- There is no date column, so churn over time cannot be shown.
+- The what-if result assumes saved customers pay the average amount (74.44 a month).
+
+## Future Work
+
+- Build a machine-learning model (for example logistic regression) and compare it with the SQL risk score.
+- Add date-based data to track churn month by month.
+- Test the recommended offers with a small pilot group, and compare the offer cost with the revenue saved.
+- Repeat the analysis on real company data.
+
+## Author
+
+**Soumen Biswas**, Data Science and Analytics Intern, Zidio Development
+
 
 
 

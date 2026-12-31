@@ -52,9 +52,9 @@ The business has customer data but does not know:
 ```
 Telco-Customer-Churn-Analysis/
 │
-├── BRD/
+├── BRD
 │
-├── dashboard_screenshots/
+├── dashboard_screenshots
 │   ├── page_01_executive_overview.png
 │   ├── page_02_customer_profile.png
 │   ├── page_03_contract_and_billing.png
@@ -62,14 +62,14 @@ Telco-Customer-Churn-Analysis/
 │   ├── page_05_risk_segments.png
 │   └── page_06_actions.png
 │
-├── dataset/
+├── dataset
 │
-├── documentations/
+├── documentations
 │   └── business_questions_with_sql_query_and_output
 │
-├── project_report/
+├── project_report
 │
-├── sql_scripts/
+├── sql_scripts
 │   ├── 01_database_setup.sql
 │   ├── 02_analysis_01.sql
 │   ├── 03_risk_score.sql

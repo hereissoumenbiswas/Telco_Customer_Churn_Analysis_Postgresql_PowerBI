@@ -129,6 +129,35 @@ Each customer gets points from three factors. The total is between 0 and 8.
 ![Page 5 - Risk Segments](images/page5_risk_segments.png)
 ![Page 6 - Actions](images/page6_actions.png)
 
+## Key Findings
+
+- **Contract is the strongest driver:** month-to-month 42.71%, one year 11.27%, two year 2.83%.
+- **The first year is the danger zone:** 47.44% churn in months 0-12, falling to 9.51% after 49 months.
+- **Payment method matters:** electronic check 45.29%, other methods 15.24% to 19.11%.
+- **Leavers pay more:** 74.44 a month on average, against 61.27 for customers who stay.
+- **Seniors churn more:** 41.68% against 23.61%. They are 16.2% of customers but 27.61% of lost revenue.
+- **Fiber optic churns more than DSL** (41.89% against 18.96%), at every tenure stage.
+- **Support services go with lower churn:** about 15% with tech support or online security, about 42% without. This is a link, not proof of cause.
+- **All 692 active high-risk customers are on month-to-month contracts:** 472 in their first year and 220 in months 13 to 24.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

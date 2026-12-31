@@ -5,3 +5,15 @@
 **Who leaves, why they leave, and who may leave next?**
 This project cleans and analyses a telecom customer dataset in PostgreSQL, builds a simple risk score in SQL, and shows the results in a 6-page Power BI dashboard.
 
+## Key Results
+
+| Measure | Result |
+| --- | --- |
+| Customers analysed | 7,043 |
+| Customers who left (churn rate) | 1,869 (**26.54%**) |
+| Monthly revenue lost | 139,130.85 (30.5% of all monthly revenue) |
+| Churn: month-to-month vs two-year contract | 42.71% vs 2.83% |
+| Churn in the first year | 47.44% |
+| Churn of High-risk customers (risk score) | 58.1%, about 2.2 times the average |
+| Active high-risk customers | 692 |
+| Monthly revenue at risk | 52,728.85 |

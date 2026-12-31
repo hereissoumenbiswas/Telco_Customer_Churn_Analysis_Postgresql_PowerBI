@@ -47,6 +47,29 @@ The business has customer data but does not know:
 - Power BI Desktop
 - GitHub
 
+## Project Structure
+
+```
+telco-customer-churn-analysis/
+├── README.md
+├── data/
+│   └── README.md                       (where to put the CSV)
+├── sql/
+│   ├── 01_setup_raw.sql                create the raw table
+│   ├── 02_clean.sql                    clean table and helper columns
+│   ├── 03_data_checks.sql              data quality checks
+│   ├── 04_analysis.sql                 questions for dashboard Pages 1-4
+│   ├── 05_risk_score.sql               build the risk score
+│   ├── 06_validation_and_actions.sql   check the score, Pages 5-6
+│   └── 07_recommendation_support.sql   numbers behind the recommendations
+├── powerbi/
+│   ├── README.md                       how to open and connect the dashboard
+│   └── measures.md                     all DAX measures
+├── images/
+│   └── README.md                       screenshot names
+└── docs/
+    └── README.md                       BRD and project report
+```
 
 
 

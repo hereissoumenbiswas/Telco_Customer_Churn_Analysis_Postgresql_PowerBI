@@ -41,6 +41,11 @@ The business has customer data but does not know:
   - 11 customers have a blank `TotalCharges`. All 11 are new customers with tenure 0.
   - There is no date column, so trends over time cannot be shown.
 
+## Tools
+
+- PostgreSQL and pgAdmin
+- Power BI Desktop
+- GitHub
 
 
 

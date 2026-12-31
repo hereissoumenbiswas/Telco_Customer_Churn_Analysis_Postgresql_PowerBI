@@ -140,6 +140,17 @@ Each customer gets points from three factors. The total is between 0 and 8.
 - **Support services go with lower churn:** about 15% with tech support or online security, about 42% without. This is a link, not proof of cause.
 - **All 692 active high-risk customers are on month-to-month contracts:** 472 in their first year and 220 in months 13 to 24.
 
+## Recommendations
+
+| # | Action | Why |
+| --- | --- | --- |
+| 1 | Move month-to-month customers to one or two year contracts with a discount | Churn is 42.71% against 2.83% for two year |
+| 2 | Reward automatic payment by bank transfer or card | Electronic check churns 45.29% |
+| 3 | Look after new customers in their first year | First-year churn is 47.44% |
+| 4 | Pilot a free trial of tech support and online security | Internet customers with neither churn 48.96% |
+| 5 | Review fiber optic price and service quality | Fiber churns 41.89% against 18.96% for DSL |
+
+**Next step:** contact the 692 high-risk customers first, keep a similar group uncontacted, and compare churn after 3 months. A 5 point fall in churn would save about 352 customers and about 26,215 a month.
 
 
 
